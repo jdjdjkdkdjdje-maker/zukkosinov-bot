@@ -1,0 +1,1442 @@
+[
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Amir Temur qaysi yilda tug‘ilgan?",
+  "options": [
+   "1336-yil",
+   "1347-yil",
+   "1360-yil",
+   "1326-yil"
+  ],
+  "correct": 0,
+  "explanation": "Amir Temur 1336-yilda Kesh (Shahrisabz) yaqinidagi Xo‘ja Ilg‘or qishlog‘ida tug‘ilgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Amir Temur davlatining poytaxti qaysi shahar edi?",
+  "options": [
+   "Buxoro",
+   "Samarqand",
+   "Hirot",
+   "Toshkent"
+  ],
+  "correct": 1,
+  "explanation": "Temuriylar davlatining poytaxti Samarqand bo‘lgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Amir Temur qaysi yilda vafot etgan?",
+  "options": [
+   "1402-yil",
+   "1409-yil",
+   "1405-yil",
+   "1414-yil"
+  ],
+  "correct": 2,
+  "explanation": "Amir Temur 1405-yilda Xitoy yurishi chog‘ida O‘trorda vafot etgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Amir Temur 1402-yilda Ankara jangida qaysi hukmdorni mag‘lub etgan?",
+  "options": [
+   "Oltin O‘rda xoni To‘xtamish",
+   "Mamluk sultoni Faraj",
+   "Hind sultoni Mahmudshoh",
+   "Usmonli sultoni Boyazid Yildirim"
+  ],
+  "correct": 3,
+  "explanation": "1402-yilgi Ankara jangida Temur Usmonli sultoni Boyazid Yildirimni mag‘lub etgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Mirzo Ulug‘bek rasadxonasi qaysi shaharda qurilgan?",
+  "options": [
+   "Samarqand",
+   "Buxoro",
+   "Xiva",
+   "Shahrisabz"
+  ],
+  "correct": 0,
+  "explanation": "Ulug‘bek rasadxonasi 1420-yillarda Samarqandda qurilgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Mirzo Ulug‘bekning mashhur astronomik asari qaysi?",
+  "options": [
+   "“Tib qonunlari”",
+   "“Ziji jadidi Ko‘ragoniy”",
+   "“Boburnoma”",
+   "“Temur tuzuklari”"
+  ],
+  "correct": 1,
+  "explanation": "“Ziji jadidi Ko‘ragoniy” Ulug‘bek va uning shogirdlari yaratgan yulduzlar jadvalidir."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Mirzo Ulug‘bek qaysi yilda o‘ldirilgan?",
+  "options": [
+   "1405-yil",
+   "1469-yil",
+   "1449-yil",
+   "1501-yil"
+  ],
+  "correct": 2,
+  "explanation": "Ulug‘bek 1449-yilda o‘z o‘g‘li Abdullatif fitnasi tufayli o‘ldirilgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Alisher Navoiy qaysi shaharda tug‘ilgan?",
+  "options": [
+   "Samarqand",
+   "Buxoro",
+   "Andijon",
+   "Hirot"
+  ],
+  "correct": 3,
+  "explanation": "Alisher Navoiy 1441-yilda Hirotda tug‘ilgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Alisher Navoiyning beshta dostondan iborat mashhur to‘plami qanday ataladi?",
+  "options": [
+   "“Xamsa”",
+   "“Devon”",
+   "“Xazoyin ul-maoniy”",
+   "“Boburnoma”"
+  ],
+  "correct": 0,
+  "explanation": "“Xamsa” (“Besh doston”) Navoiy ijodining cho‘qqisidir."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Hindistonda Boburiylar sulolasiga kim asos solgan?",
+  "options": [
+   "Amir Temur",
+   "Zahiriddin Muhammad Bobur",
+   "Mirzo Ulug‘bek",
+   "Husayn Boyqaro"
+  ],
+  "correct": 1,
+  "explanation": "Bobur 1526-yilgi Panipat jangidan so‘ng Hindistonda Boburiylar davlatiga asos solgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "“Boburnoma” asarining muallifi kim?",
+  "options": [
+   "Alisher Navoiy",
+   "Mirzo Ulug‘bek",
+   "Zahiriddin Muhammad Bobur",
+   "Sharafiddin Ali Yazdiy"
+  ],
+  "correct": 2,
+  "explanation": "“Boburnoma” — Boburning xotiralari va tarixiy-geografik asari."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Zahiriddin Muhammad Bobur qaysi shaharda tug‘ilgan?",
+  "options": [
+   "Samarqand",
+   "Hirot",
+   "Toshkent",
+   "Andijon"
+  ],
+  "correct": 3,
+  "explanation": "Bobur 1483-yilda Andijonda tug‘ilgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "“Algoritm” atamasi qaysi buyuk olimning nomidan kelib chiqqan?",
+  "options": [
+   "Muhammad al-Xorazmiy",
+   "Abu Rayhon Beruniy",
+   "Ibn Sino",
+   "Mirzo Ulug‘bek"
+  ],
+  "correct": 0,
+  "explanation": "“Algoritm” so‘zi al-Xorazmiy nomining lotincha shaklidan kelib chiqqan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "“Tib qonunlari” asarining muallifi kim?",
+  "options": [
+   "Abu Rayhon Beruniy",
+   "Abu Ali ibn Sino",
+   "Imom Buxoriy",
+   "Muhammad al-Xorazmiy"
+  ],
+  "correct": 1,
+  "explanation": "Ibn Sino “Tib qonunlari” (“Al-Qonun fit-tib”) asarini yozgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Abu Rayhon Beruniy qaysi o‘lkada tug‘ilgan?",
+  "options": [
+   "Buxoro",
+   "Samarqand",
+   "Xorazm",
+   "Termiz"
+  ],
+  "correct": 2,
+  "explanation": "Beruniy 973-yilda Xorazmning Kat shahrida tug‘ilgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "“Al-Jome as-sahih” hadislar to‘plamining muallifi kim?",
+  "options": [
+   "Ibn Sino",
+   "Bahouddin Naqshband",
+   "Mahmud Qoshg‘ariy",
+   "Imom Buxoriy"
+  ],
+  "correct": 3,
+  "explanation": "Imom Buxoriy bu asarni yaratgan, u Buxoroda tug‘ilgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Naqshbandiya tariqatiga kim asos solgan?",
+  "options": [
+   "Bahouddin Naqshband",
+   "Ahmad Yassaviy",
+   "Imom Buxoriy",
+   "Najmiddin Kubro"
+  ],
+  "correct": 0,
+  "explanation": "Bahouddin Naqshband Buxoro yaqinida yashagan va naqshbandiya tariqatiga asos solgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Somoniylar davlatining poytaxti qaysi shahar edi?",
+  "options": [
+   "Samarqand",
+   "Buxoro",
+   "Marv",
+   "Urganch"
+  ],
+  "correct": 1,
+  "explanation": "Somoniylar davlati (IX–X asr) poytaxti Buxoro bo‘lgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Somoniylar davlatini 999-yilda qaysi sulola tugatdi?",
+  "options": [
+   "Saljuqiylar",
+   "Xorazmshohlar",
+   "Qoraxoniylar",
+   "Temuriylar"
+  ],
+  "correct": 2,
+  "explanation": "999-yilda Qoraxoniylar Buxoroni egallab, Somoniylar davlatini tugatgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Zardushtiylikning muqaddas kitobi qaysi?",
+  "options": [
+   "Veda",
+   "Injil",
+   "Zabur",
+   "Avesto"
+  ],
+  "correct": 3,
+  "explanation": "Avesto — zardushtiylikning muqaddas kitobi."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Aleksandr Makedonskiyga qarshi kurashgan so‘g‘d sarkardasi kim?",
+  "options": [
+   "Spitamen",
+   "Kanishka",
+   "Doro",
+   "Tomiris"
+  ],
+  "correct": 0,
+  "explanation": "Spitamen miloddan avvalgi IV asrda Aleksandr bosqinchilariga qarshi kurashgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Kushon podsholigining mashhur hukmdori kim edi?",
+  "options": [
+   "Spitamen",
+   "Kanishka",
+   "Ismoil Somoniy",
+   "Mahmud G‘aznaviy"
+  ],
+  "correct": 1,
+  "explanation": "Kanishka Kushon podsholigining eng mashhur hukmdorlaridan biri."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Buyuk Ipak yo‘li qaysi hududlarni bog‘lagan?",
+  "options": [
+   "Hindistonni Afrika bilan",
+   "Rossiyani Yaponiya bilan",
+   "Xitoyni Yevropa va O‘rta yer dengizi bilan",
+   "Amerikani Yevropa bilan"
+  ],
+  "correct": 2,
+  "explanation": "Ipak yo‘li Sharq va G‘arbni bog‘lagan, Movarounnahr shaharlari uning muhim bekatlari bo‘lgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Chingizxon qo‘shinlari Movarounnahrga qaysi yilda bostirib kirgan?",
+  "options": [
+   "1137-yil",
+   "1245-yil",
+   "1370-yil",
+   "1219-yil"
+  ],
+  "correct": 3,
+  "explanation": "Chingizxon 1219–1221-yillarda Xorazmshohlar davlati va Movarounnahrga yurish qilgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Jaloliddin Manguberdi mo‘g‘ullar bilan 1221-yilda qaysi daryo bo‘yida jang qilgan?",
+  "options": [
+   "Sind (Hind) daryosi",
+   "Sirdaryo",
+   "Amudaryo",
+   "Zarafshon"
+  ],
+  "correct": 0,
+  "explanation": "Sind daryosi bo‘yidagi jangda Jaloliddin Manguberdi mo‘g‘ullarga qattiq qarshilik ko‘rsatgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Shayboniylar davlatiga kim asos solgan?",
+  "options": [
+   "Abdulla Xon II",
+   "Muhammad Shayboniyxon",
+   "Shohmurod",
+   "Shohruxbiy"
+  ],
+  "correct": 1,
+  "explanation": "Muhammad Shayboniyxon 1500-yilda Samarqandni egallab, Shayboniylar davlatini tuzgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Hirotda hukmronlik qilgan va Navoiyning do‘sti bo‘lgan temuriy hukmdor kim?",
+  "options": [
+   "Mirzo Ulug‘bek",
+   "Abu Said",
+   "Husayn Boyqaro",
+   "Bobur"
+  ],
+  "correct": 2,
+  "explanation": "Husayn Boyqaro 1469–1506-yillarda Hirotda hukmronlik qilgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Buxoro amirligida hokimiyat qaysi sulola qo‘lida bo‘lgan?",
+  "options": [
+   "Ming",
+   "Shayboniylar",
+   "Somoniylar",
+   "Mang‘itlar"
+  ],
+  "correct": 3,
+  "explanation": "Buxoro amirligini 1785-yildan mang‘itlar sulolasi boshqargan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Qo‘qon xonligiga qaysi sulola asos solgan?",
+  "options": [
+   "Ming sulolasi",
+   "Mang‘itlar",
+   "Qo‘ng‘irotlar",
+   "Shayboniylar"
+  ],
+  "correct": 0,
+  "explanation": "Qo‘qon xonligi 1709-yilda Shohruxbiy (Ming sulolasi) tomonidan tashkil etilgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Xiva xonligini 1804-yildan qaysi sulola boshqargan?",
+  "options": [
+   "Ming",
+   "Qo‘ng‘irotlar",
+   "Mang‘itlar",
+   "Temuriylar"
+  ],
+  "correct": 1,
+  "explanation": "Xivada XIX asrda hokimiyat Qo‘ng‘irotlar sulolasi qo‘lida bo‘lgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Toshkent Rossiya imperiyasi tomonidan qaysi yilda bosib olingan?",
+  "options": [
+   "1850-yil",
+   "1876-yil",
+   "1865-yil",
+   "1898-yil"
+  ],
+  "correct": 2,
+  "explanation": "Toshkent 1865-yilda general Chernyayev boshchiligidagi qo‘shin tomonidan bosib olingan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Turkiston general-gubernatorligi qaysi yilda tashkil etilgan?",
+  "options": [
+   "1865-yil",
+   "1876-yil",
+   "1917-yil",
+   "1867-yil"
+  ],
+  "correct": 3,
+  "explanation": "Turkiston general-gubernatorligi 1867-yilda tuzilgan, uning birinchi boshlig‘i K. fon Kaufman bo‘lgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "1898-yilda Farg‘ona vodiysida bo‘lgan qo‘zg‘olon rahbari kim edi?",
+  "options": [
+   "Dukchi Eshon",
+   "Sherali Xon",
+   "Behbudiy",
+   "Fitrat"
+  ],
+  "correct": 0,
+  "explanation": "1898-yilgi Andijon qo‘zg‘olonini Dukchi Eshon boshlagan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "1916-yilgi mustamlakachilikka qarshi qo‘zg‘olon qaysi shaharda boshlangan?",
+  "options": [
+   "Buxoro",
+   "Jizzax",
+   "Xiva",
+   "Termiz"
+  ],
+  "correct": 1,
+  "explanation": "1916-yil iyulida Jizzaxda katta xalq qo‘zg‘oloni boshlangan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "“Padarkush” dramasini kim yozgan?",
+  "options": [
+   "Abdulla Qodiriy",
+   "Hamza",
+   "Mahmudxo‘ja Behbudiy",
+   "Cho‘lpon"
+  ],
+  "correct": 2,
+  "explanation": "Behbudiyning “Padarkush” (1911) dramasi o‘zbek dramaturgiyasining ilk namunasi sanaladi."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "“Turkiy Guliston yohud axloq” asarining muallifi, jadid ma’rifatparvari kim?",
+  "options": [
+   "Munavvarqori",
+   "Fitrat",
+   "Sadriddin Ayniy",
+   "Abdulla Avloniy"
+  ],
+  "correct": 3,
+  "explanation": "Abdulla Avloniy — jadidchilik harakatining yirik namoyandasi."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Turkiston Muxtoriyati 1917-yilda qaysi shaharda e’lon qilingan?",
+  "options": [
+   "Qo‘qon",
+   "Toshkent",
+   "Samarqand",
+   "Buxoro"
+  ],
+  "correct": 0,
+  "explanation": "Turkiston Muxtoriyati 1917-yil noyabrida Qo‘qonda e’lon qilingan (Qo‘qon muxtoriyati)."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "O‘zbekiston SSR qaysi yilda tashkil topgan?",
+  "options": [
+   "1917-yil",
+   "1924-yil",
+   "1936-yil",
+   "1941-yil"
+  ],
+  "correct": 1,
+  "explanation": "O‘zbekiston SSR 1924-yilda milliy-hududiy chegaralanish natijasida tuzilgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "O‘zbekiston poytaxti qaysi yili Samarqanddan Toshkentga ko‘chirilgan?",
+  "options": [
+   "1924-yil",
+   "1936-yil",
+   "1930-yil",
+   "1947-yil"
+  ],
+  "correct": 2,
+  "explanation": "1930-yilda respublika poytaxti Samarqanddan Toshkentga ko‘chirilgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Sovet Ittifoqi Ikkinchi jahon urushiga qaysi sanada tortilgan?",
+  "options": [
+   "1939-yil 1-sentabr",
+   "1945-yil 9-may",
+   "1940-yil 15-avgust",
+   "1941-yil 22-iyun"
+  ],
+  "correct": 3,
+  "explanation": "Germaniya SSSRga 1941-yil 22-iyunda hujum qilgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Toshkentda halokatli zilzila qaysi yili bo‘lgan?",
+  "options": [
+   "1966-yil",
+   "1948-yil",
+   "1975-yil",
+   "1989-yil"
+  ],
+  "correct": 0,
+  "explanation": "Toshkent zilzilasi 1966-yil 26-aprelda sodir bo‘lgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "O‘zbek tiliga davlat tili maqomi qaysi yilda berilgan?",
+  "options": [
+   "1991-yil",
+   "1989-yil",
+   "1978-yil",
+   "1992-yil"
+  ],
+  "correct": 1,
+  "explanation": "“Davlat tili haqida”gi qonun 1989-yil 21-oktabrda qabul qilingan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "O‘zbekiston Mustaqillik kuni qachon nishonlanadi?",
+  "options": [
+   "31-avgust",
+   "8-dekabr",
+   "1-sentabr",
+   "21-mart"
+  ],
+  "correct": 2,
+  "explanation": "1991-yil 31-avgustda mustaqillik e’lon qilingan, bayram 1-sentabrda nishonlanadi."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "O‘zbekiston Respublikasi Konstitutsiyasi qachon qabul qilingan?",
+  "options": [
+   "1991-yil 1-sentabr",
+   "1993-yil 2-iyul",
+   "1994-yil 1-iyul",
+   "1992-yil 8-dekabr"
+  ],
+  "correct": 3,
+  "explanation": "Konstitutsiya 1992-yil 8-dekabrda qabul qilingan, shu kun Konstitutsiya kuni."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "O‘zbekiston davlat bayrog‘i qaysi yili tasdiqlangan?",
+  "options": [
+   "1991-yil 18-noyabr",
+   "1992-yil 2-iyul",
+   "1991-yil 1-sentabr",
+   "1992-yil 8-dekabr"
+  ],
+  "correct": 0,
+  "explanation": "Davlat bayrog‘i 1991-yil 18-noyabrda tasdiqlangan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "O‘zbekiston davlat gerbi qaysi sanada qabul qilingan?",
+  "options": [
+   "1991-yil 18-noyabr",
+   "1992-yil 2-iyul",
+   "1992-yil 10-dekabr",
+   "1994-yil 1-iyul"
+  ],
+  "correct": 1,
+  "explanation": "Davlat gerbi 1992-yil 2-iyulda qabul qilingan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "O‘zbekiston davlat madhiyasi qaysi yili tasdiqlangan?",
+  "options": [
+   "1991-yil",
+   "1994-yil",
+   "1992-yil",
+   "1996-yil"
+  ],
+  "correct": 2,
+  "explanation": "Davlat madhiyasi 1992-yil 10-dekabrda tasdiqlangan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Milliy valyuta — so‘m qaysi yili to‘liq muomalaga kiritilgan?",
+  "options": [
+   "1991-yil",
+   "1992-yil",
+   "1998-yil",
+   "1994-yil"
+  ],
+  "correct": 3,
+  "explanation": "So‘m 1994-yil 1-iyuldan to‘liq muomalaga kiritilgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "O‘zbekiston BMTga qaysi yilda a’zo bo‘lgan?",
+  "options": [
+   "1992-yil",
+   "1991-yil",
+   "1995-yil",
+   "1998-yil"
+  ],
+  "correct": 0,
+  "explanation": "O‘zbekiston 1992-yil 2-martda BMT a’zosi bo‘lgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "O‘zbekiston Respublikasining birinchi Prezidenti kim?",
+  "options": [
+   "Shavkat Mirziyoyev",
+   "Islom Karimov",
+   "Abdulla Oripov",
+   "Mirzo Ulug‘bek"
+  ],
+  "correct": 1,
+  "explanation": "Islom Karimov 1991–2016-yillarda mamlakat Prezidenti bo‘lgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Shavkat Mirziyoyev qaysi yilda O‘zbekiston Prezidenti etib saylangan?",
+  "options": [
+   "2010-yil",
+   "2013-yil",
+   "2016-yil",
+   "2019-yil"
+  ],
+  "correct": 2,
+  "explanation": "Mirziyoyev 2016-yil dekabrida Prezident etib saylangan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Navro‘z bayrami qaysi sanada nishonlanadi?",
+  "options": [
+   "1-sentabr",
+   "8-dekabr",
+   "1-yanvar",
+   "21-mart"
+  ],
+  "correct": 3,
+  "explanation": "Navro‘z — bahor va yangi yil bayrami, 21-martda nishonlanadi."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Registon maydonidagi uchta madrasa qaysilar?",
+  "options": [
+   "Ulug‘bek, Sherdor, Tillakori",
+   "Mir Arab, Kalon, Ko‘kaldosh",
+   "Xo‘ja Ahror, Shohi Zinda, Gur Amir",
+   "Poyi Kalon, Ark, Labi Hovuz"
+  ],
+  "correct": 0,
+  "explanation": "Samarqand Registonida Ulug‘bek, Sherdor va Tillakori madrasalari joylashgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Bibixonim masjidi qaysi shaharda joylashgan?",
+  "options": [
+   "Buxoro",
+   "Samarqand",
+   "Toshkent",
+   "Xiva"
+  ],
+  "correct": 1,
+  "explanation": "Bibixonim jome masjidini Amir Temur Hindiston yurishidan keyin Samarqandda qurdirgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Amir Temurning Oqsaroy saroyi qaysi shaharda qurilgan?",
+  "options": [
+   "Samarqand",
+   "Buxoro",
+   "Shahrisabz",
+   "Termiz"
+  ],
+  "correct": 2,
+  "explanation": "Oqsaroy Temur tug‘ilgan joy — Shahrisabzda qurilgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Amir Temurning davlat boshqaruvi va harbiy san’atga oid asari qanday ataladi?",
+  "options": [
+   "“Zafarnoma”",
+   "“Boburnoma”",
+   "“Xamsa”",
+   "“Temur tuzuklari”"
+  ],
+  "correct": 3,
+  "explanation": "“Temur tuzuklari” Temurning davlat boshqaruvi haqidagi qoidalarini o‘z ichiga oladi."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "“Zafarnoma” asarida Amir Temur tarixini kim yozgan?",
+  "options": [
+   "Sharafiddin Ali Yazdiy",
+   "Alisher Navoiy",
+   "Ibn Arabshoh",
+   "Mirzo Ulug‘bek"
+  ],
+  "correct": 0,
+  "explanation": "Sharafiddin Ali Yazdiy “Zafarnoma”da Amir Temur faoliyatini bayon etgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "“Devonu lug‘otit turk” asarining muallifi kim?",
+  "options": [
+   "Yusuf Xos Hojib",
+   "Mahmud Qoshg‘ariy",
+   "Ahmad Yassaviy",
+   "Alisher Navoiy"
+  ],
+  "correct": 1,
+  "explanation": "Mahmud Qoshg‘ariy XI asrda turkiy tillar lug‘ati — “Devonu lug‘otit turk”ni yaratgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "Amir Temur maqbarasi — Gur-i Amir qaysi shaharda joylashgan?",
+  "options": [
+   "Buxoro",
+   "Shahrisabz",
+   "Samarqand",
+   "Toshkent"
+  ],
+  "correct": 2,
+  "explanation": "Gur-i Amir Samarqandda joylashgan, unda Amir Temur va temuriy shahzodalar dafn etilgan."
+ },
+ {
+  "subject": "Tarix",
+  "topic": "O‘zbekiston tarixi",
+  "level": "orta",
+  "question": "“Hikmat” she’rlar to‘plamining muallifi, turkiy tasavvuf shoiri kim?",
+  "options": [
+   "Mahmud Qoshg‘ariy",
+   "Yusuf Xos Hojib",
+   "Alisher Navoiy",
+   "Ahmad Yassaviy"
+  ],
+  "correct": 3,
+  "explanation": "Ahmad Yassaviy “Hikmat” asari bilan turkiy tilda tasavvuf adabiyotiga asos solgan."
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "“Mehrobdan chayon” romanining muallifi kim?",
+  "options": [
+   "Cho‘lpon",
+   "Abdulla Qodiriy",
+   "G‘afur G‘ulom",
+   "Oybek"
+  ],
+  "correct": 1,
+  "explanation": "“Mehrobdan chayon” — o‘zbek romanchiligi asoschisi Abdulla Qodiriyning ikkinchi yirik asari.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "“Mehrobdan chayon” qaysi janrdagi asar?",
+  "options": [
+   "Doston",
+   "Hikoya",
+   "Roman",
+   "Drama"
+  ],
+  "correct": 2,
+  "explanation": "Asar tarixiy roman bo‘lib, XIX asrdagi xon zamonlarini tasvirlaydi.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "“Mehrobdan chayon” romani birinchi marta qayerda va qachon bosilgan?",
+  "options": [
+   "1922-yil, Toshkentda",
+   "1935-yil, Buxoroda",
+   "1926-yil, Qo‘qonda",
+   "1929-yil, Samarqandda"
+  ],
+  "correct": 3,
+  "explanation": "Roman 1929-yilda Samarqandda nashr etilgan.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "“Mehrobdan chayon” romanini Abdulla Qodiriy qachon yozib tugatgan?",
+  "options": [
+   "1928-yil fevralida",
+   "1922-yil yanvarida",
+   "1934-yil iyunida",
+   "1926-yil dekabrida"
+  ],
+  "correct": 0,
+  "explanation": "Muallif romanni 1928-yil 15-fevralda tugatgan.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "Romanning bosh qahramoni kim?",
+  "options": [
+   "Otabek",
+   "Anvar",
+   "Sultonali",
+   "Qobil"
+  ],
+  "correct": 1,
+  "explanation": "Anvar — romanning bosh qahramoni, Ra’noning sevgilisi.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "Ra’no kimning qizi?",
+  "options": [
+   "Mulla Abdurahmonning qizi",
+   "Xudoyorxonning qizi",
+   "Solih maxdumning qizi",
+   "Salim bo‘yoqchining qizi"
+  ],
+  "correct": 2,
+  "explanation": "Ra’no — Solih maxdumning qizi va Anvarning sevgilisi.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "Solih maxdum romanda qanday kasb egasi?",
+  "options": [
+   "Bo‘yoqchi",
+   "Mirzaboshi",
+   "Qozi",
+   "Maktabdor domla (muallim, imom)"
+  ],
+  "correct": 3,
+  "explanation": "Solih maxdum — maktabdor domla, uning yumoristik obrazi adib yutug‘i hisoblanadi.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "Romanda tasvirlangan Qo‘qon xoni kim?",
+  "options": [
+   "Xudoyorxon",
+   "Umarxon",
+   "Olimxon",
+   "Muhammad Alixon"
+  ],
+  "correct": 0,
+  "explanation": "Romanda Qo‘qon xoni Xudoyorxon zamonidagi zulm va o‘zboshimchalik ko‘rsatilgan.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "Anvarning do‘sti, uni qutqarish uchun Anvar xon huzuriga borgan qahramon kim?",
+  "options": [
+   "Nasim",
+   "Sultonali",
+   "Qobil",
+   "Abdurahmon"
+  ],
+  "correct": 1,
+  "explanation": "Anvar do‘sti Sultonalini qutqarish uchun Xudoyorxon huzuriga kelgan.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "Anvar romanda kimning o‘g‘li va kimning tarbiyasida bo‘lgan?",
+  "options": [
+   "Solih maxdumning o‘g‘li",
+   "Xudoyorxonning o‘g‘li",
+   "Salim bo‘yoqchining o‘g‘li, Solih maxdum asrandisi",
+   "Muhammad Rajabbekning o‘g‘li"
+  ],
+  "correct": 2,
+  "explanation": "Anvar Salim bo‘yoqchining o‘g‘li bo‘lib, Solih maxdum tarbiyasida o‘sgan.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "“Mehrobdan chayon” nomi kimlarga ishora qiladi?",
+  "options": [
+   "Xon saroyidagi hunarmandlarga",
+   "Dehqon va chorvadorlarga",
+   "Bozor savdogarlariga",
+   "Muqaddas dargohdan chiqqan ikkiyuzlamachi, munofiq kishilarga"
+  ],
+  "correct": 3,
+  "explanation": "Nom muqaddas joy — mehrobdan chiqqan chayon kabi nomunosib munofiq ulamolarga ishora.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "“Mehrobdan chayon” romani asosida qaysi kinofilm yaratilgan?",
+  "options": [
+   "“Zulmatni tark etib”",
+   "“Shum bola”",
+   "“O‘tkan kunlar”",
+   "“Mahallada duv-duv gap”"
+  ],
+  "correct": 0,
+  "explanation": "Roman asosida “Zulmatni tark etib” kinofilmi suratga olingan.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "Abdulla Qodiriyning birinchi romani qaysi?",
+  "options": [
+   "“Mehrobdan chayon”",
+   "“O‘tkan kunlar”",
+   "“Kecha va kunduz”",
+   "“Obid ketmon”"
+  ],
+  "correct": 1,
+  "explanation": "“O‘tkan kunlar” Qodiriyning birinchi, “Mehrobdan chayon” ikkinchi romanidir.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "“Shum bola” qissasining muallifi kim?",
+  "options": [
+   "Abdulla Qahhor",
+   "O‘tkir Hoshimov",
+   "G‘afur G‘ulom",
+   "Abdulla Qodiriy"
+  ],
+  "correct": 2,
+  "explanation": "“Shum bola” — G‘afur G‘ulomning mashhur avtobiografik qissasi.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "“Shum bola” qissasi dastlab qaysi yilda e’lon qilingan?",
+  "options": [
+   "1926-yil",
+   "1945-yil",
+   "1961-yil",
+   "1936-yil"
+  ],
+  "correct": 3,
+  "explanation": "Qissa 1936-yilda e’lon qilingan, keyinchalik muallif uni qayta ishlagan.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "Qissa dastlab qanday nom bilan nashr etilgan?",
+  "options": [
+   "“Dovdirash”",
+   "“Yodgor”",
+   "“Netay”",
+   "“Tirik murda”"
+  ],
+  "correct": 0,
+  "explanation": "Qissa 1936-yilda “Dovdirash” nomi bilan chiqqan, keyin “Shum bola” deb atalgan.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "“Shum bola” voqealari qayerda kechadi?",
+  "options": [
+   "Samarqandda",
+   "Toshkent mahallalarida",
+   "Buxoroda",
+   "Xivada"
+  ],
+  "correct": 1,
+  "explanation": "Asarda asr boshidagi Toshkent hayoti tasvirlangan.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "“Shum bola” asari qaysi turga mansub?",
+  "options": [
+   "Tarixiy roman",
+   "Lirik doston",
+   "Avtobiografik xarakterdagi qissa",
+   "Sahna asari"
+  ],
+  "correct": 2,
+  "explanation": "Asarda muallifning bolaligi va asr boshidagi Toshkent hayoti aks etgan.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "Shum bolaning do‘sti kim?",
+  "options": [
+   "Anvar",
+   "Sultonali",
+   "Qobil",
+   "Omon"
+  ],
+  "correct": 3,
+  "explanation": "Shum bolaning yaqin do‘sti Omon bo‘lib, ular birga turli ish va sarguzashtlarni boshdan kechirgan.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "Omon va Shum bola qo‘ylarni qaysi bozorga haydab borishadi?",
+  "options": [
+   "Ko‘kterak bozori",
+   "Chorsu bozori",
+   "Eski Juva bozori",
+   "Samarqand darvozasi"
+  ],
+  "correct": 0,
+  "explanation": "Epizodda bolalar qo‘ylarni Ko‘kterak bozoriga olib borishadi.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "“Shum bola” qissasi kimning tilidan hikoya qilinadi?",
+  "options": [
+   "Ona tilidan",
+   "Shum bolaning o‘z tilidan",
+   "Yozuvchi-kuzatuvchi tilidan",
+   "Omon tilidan"
+  ],
+  "correct": 1,
+  "explanation": "Qahramon o‘z hayotini o‘zi hikoya qiladi.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "G‘afur G‘ulom qaysi shaharda tug‘ilgan?",
+  "options": [
+   "Samarqand",
+   "Namangan",
+   "Toshkent",
+   "Farg‘ona"
+  ],
+  "correct": 2,
+  "explanation": "G‘afur G‘ulom 1903-yilda Toshkentda tug‘ilgan.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "G‘afur G‘ulom qaysi yilda tug‘ilgan?",
+  "options": [
+   "1894-yil",
+   "1913-yil",
+   "1941-yil",
+   "1903-yil"
+  ],
+  "correct": 3,
+  "explanation": "G‘afur G‘ulom 1903–1966-yillarda yashagan.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "G‘afur G‘ulomning 1931-yilda chiqqan birinchi she’riy to‘plami qanday ataladi?",
+  "options": [
+   "“Dinamo”",
+   "“Tirik qo‘shiqlar”",
+   "“Netay”",
+   "“Shum bola”"
+  ],
+  "correct": 0,
+  "explanation": "“Dinamo” (1931) shoirning birinchi to‘plami, “Tirik qo‘shiqlar” 1932-yilda chiqqan.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "Quyidagilardan qaysi biri G‘afur G‘ulomning asari?",
+  "options": [
+   "“Kecha va kunduz”",
+   "“Netay”",
+   "“Ikki eshik orasi”",
+   "“Sariq devni minib”"
+  ],
+  "correct": 1,
+  "explanation": "“Netay” — G‘afur G‘ulomning hikoyasi; qolgan asarlar boshqa mualliflarniki.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "“Shum bola” qaysi nufuzli ro‘yxatga kiritilgan?",
+  "options": [
+   "Nobel adabiyot mukofoti nomzodlari",
+   "Jahon mumtoz romanlari ro‘yxati",
+   "BBCning “Barcha davrlarning 100 ta eng buyuk bolalar kitoblari” ro‘yxati",
+   "UNESCO dunyo merosi ro‘yxati"
+  ],
+  "correct": 2,
+  "explanation": "Qissa BBC tuzgan eng buyuk bolalar kitoblari ro‘yxatidan o‘rin olgan.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "“Dunyoning ishlari” qissasining muallifi kim?",
+  "options": [
+   "Pirimqul Qodirov",
+   "Said Ahmad",
+   "Xudoyberdi To‘xtaboyev",
+   "O‘tkir Hoshimov"
+  ],
+  "correct": 3,
+  "explanation": "“Dunyoning ishlari” — O‘tkir Hoshimovning mashhur qissasi.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "“Dunyoning ishlari” qanday tuzilgan?",
+  "options": [
+   "Katta-kichik novellalardan iborat",
+   "Yagona uzluksiz syujetdan",
+   "She’riy bandlardan",
+   "Sahna ko‘rinishlaridan"
+  ],
+  "correct": 0,
+  "explanation": "Qissa katta-kichik novellalardan tashkil topgan.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "“Dunyoning ishlari” qissasining asosiy mavzusi nima?",
+  "options": [
+   "Urush va qahramonlik",
+   "Ona va ona mehri",
+   "Xon zamonlaridagi zulm",
+   "Sayohat va sarguzasht"
+  ],
+  "correct": 1,
+  "explanation": "Asarda ona timsoli markaziy o‘rin tutadi.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "“Dunyoning ishlari” qissasi qaysi yilda yozilgan?",
+  "options": [
+   "1962-yil",
+   "1999-yil",
+   "1982-yil",
+   "2005-yil"
+  ],
+  "correct": 2,
+  "explanation": "Qissa 1982-yilda e’lon qilingan.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "Said Ahmad “Dunyoning ishlari” asarini nima deb atashni istagan?",
+  "options": [
+   "Roman",
+   "Ertak",
+   "Doston emas, hikoya",
+   "Qissa emas, doston"
+  ],
+  "correct": 3,
+  "explanation": "Said Ahmad uni qissa emas, doston deb atashni istaganini aytgan: u qo‘shiqday o‘qiladi.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "O‘tkir Hoshimov qayerda tug‘ilgan?",
+  "options": [
+   "Toshkentda",
+   "Samarqandda",
+   "Andijonda",
+   "Buxoroda"
+  ],
+  "correct": 0,
+  "explanation": "O‘tkir Hoshimov 1941-yilda Toshkentda tug‘ilgan.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "O‘tkir Hoshimov qaysi yilda vafot etgan?",
+  "options": [
+   "1999-yil",
+   "2013-yil",
+   "2005-yil",
+   "2020-yil"
+  ],
+  "correct": 1,
+  "explanation": "Adib 2013-yil 24-mayda vafot etgan.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "O‘tkir Hoshimovning 1962-yilda chiqqan birinchi kitobi qaysi?",
+  "options": [
+   "“Cho‘l havosi”",
+   "“Bahor qaytmaydi”",
+   "“Po‘lat chavandoz”",
+   "“Qalbingga quloq sol”"
+  ],
+  "correct": 2,
+  "explanation": "“Po‘lat chavandoz” (1962) ocherklar to‘plami, “Cho‘l havosi” (1963) esa birinchi yirik badiiy asari.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "Quyidagilardan qaysi biri O‘tkir Hoshimovning asari?",
+  "options": [
+   "“Mehrobdan chayon”",
+   "“Shum bola”",
+   "“O‘tkan kunlar”",
+   "“Ikki eshik orasi”"
+  ],
+  "correct": 3,
+  "explanation": "“Ikki eshik orasi” — Hoshimovning romani.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "O‘tkir Hoshimov qanday faxriy unvonga sazovor bo‘lgan?",
+  "options": [
+   "O‘zbekiston xalq yozuvchisi",
+   "Qahramon yozuvchi",
+   "Jahon adabiyoti akademigi",
+   "Xalq artisti"
+  ],
+  "correct": 0,
+  "explanation": "Hoshimov O‘zbekiston xalq yozuvchisi unvoniga ega.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "“Dunyoning ishlari”dagi hikoyalardan biri qaysi?",
+  "options": [
+   "“Qalbingga quloq sol”",
+   "“Tilla sirg‘a”",
+   "“Bahor qaytmaydi”",
+   "“Ikki eshik orasi”"
+  ],
+  "correct": 1,
+  "explanation": "“Tilla sirg‘a” “Dunyoning ishlari” qissasidan bir bob; boshqalari alohida asarlar.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "“Dunyoning ishlari” asosida nima yaratilgan?",
+  "options": [
+   "Balet",
+   "Opera",
+   "Kinofilm",
+   "Rasmlar albomi"
+  ],
+  "correct": 2,
+  "explanation": "Qissa asosida suratga olingan film yillar davomida televizorda ko‘p marta namoyish etilgan.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "O‘tkir Hoshimovning 1963-yilda chiqqan, birinchi yirik badiiy asari hisoblangan qissasi qaysi?",
+  "options": [
+   "“Dunyoning ishlari”",
+   "“Bahor qaytmaydi”",
+   "“Po‘lat chavandoz”",
+   "“Cho‘l havosi”"
+  ],
+  "correct": 3,
+  "explanation": "“Cho‘l havosi” (1963) Hoshimovning birinchi yirik badiiy asari hisoblanadi.",
+  "emoji": "📚"
+ },
+ {
+  "subject": "Adabiyot",
+  "topic": "Badiiy asarlar",
+  "level": "orta",
+  "question": "“Dunyoning ishlari” asari qaysi adabiy mukofot bilan taqdirlangan (1983)?",
+  "options": [
+   "Oybek nomidagi mukofot",
+   "Alisher Navoiy mukofoti",
+   "Lenin mukofoti",
+   "Behbudiy mukofoti"
+  ],
+  "correct": 0,
+  "explanation": "Qissa uchun 1983-yilda Oybek nomidagi adabiy mukofot berilgan.",
+  "emoji": "📚"
+ }
+]
